@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #fff;
+    color: #333;
+}
+
+header {
+    background: #2c3e50;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+nav {
+    background: #adab14;
+    padding: 0.5rem;
+    text-align: center;
+}
+
+nav a {
+    color: rgb(0, 0, 0);
+    margin: 0 1rem;
+    text-decoration: none;
+}
+
+.hero {
+    background: url('https://source.unsplash.com/1600x600/?restaurant') no-repeat center center/cover;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2rem;
+    text-shadow: 2px 2px 4px #000000;
+}
+
+.zero {
+    background: url('https://source.unsplash.com/1600x600/?restaurant') no-repeat center center/cover;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(0, 0, 0);
+    font-size: 2rem;
+    text-shadow: 2px 2px 4px #ac0e0e;
+}
+
+.menu,
+.form,
+.contact {
+    padding: 2rem;
+}
+
+
+footer {
+    background: #062647;
+    color: rgb(3, 101, 230);
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
